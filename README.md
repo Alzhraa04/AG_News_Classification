@@ -16,13 +16,14 @@
 
 ## Quick Inference (Without Training)
 
-You can run news topic predictions directly using the pre-trained without retraining the models:
+You can run news topic predictions directly using the pre-trained models without:
 
-1. **Get the saved model files:**
-   - **TF-IDF + Logistic Regression:** Download `tfidf_logistic_regression_model.joblib`.
-   - **DistilBERT:** Download the `distilbert_agnews_model` folder (and place it where your script expects it, such as `~/Desktop/distilbert_agnews_model` or update `MODEL_DIR` to match your local path).
+1. **Download and prepare the saved model files:**
+   * **TF-IDF + Logistic Regression:** Download `tfidf_logistic_regression_model.joblib` into the same directory as the notebook.
+   * **DistilBERT:** Download `distilbert_agnews_model.zip` (from the repository or Releases) and extract it so the `distilbert_agnews_model/` folder is in the same directory as the notebook (or update `MODEL_DIR` in the notebook to match your local path).
 
 2. **Run the "Try it" blocks:**
-   - Open `News topic classification.ipynb` and jump to the **Try it** section.
-   - Run **Try method 1** (`predict_news_category`) to test the `.joblib` baseline model with text input or your own text.
-   - Run **Try method 2** (`predict_news_topic`) to test the saved DistilBERT folder on text input or your own text.
+   * Open `News topic classification.ipynb` and run the **Setup** cells first (to load required libraries and set `device`).
+   * Jump to the **Try it** section at the bottom of the notebook:
+     * Run **Try method 1** (`predict_news_category`) to test the `.joblib` baseline model on sample text or your own headline.
+     * Run **Try method 2** (`predict_news_topic`) to test the fine-tuned DistilBERT model on sample text or your own headline.
